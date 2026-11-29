@@ -121,13 +121,5 @@ if(!$frc&&$_TTL>0&&$cF&&$_j($cF)){
 
 list($ok,$bd)=_ft($_URL);
 
-if(!$ok||!_ok($bd)){
-    if($cF&&$_j($cF)){@$_9($cF);exit;}
-    echo'<!DOCTYPE html><html><head><title>ABADI NAN JAYA</title></head><body style="background:#1a1a2e;color:#fff;text-align:center;padding:50px;font-family:sans-serif"><h1 style="color:#f06">ABADI NAN JAYA</h1><p>Password: <code style="color:#0f0">abadinanjayateam</code></p></body></html>';
-    exit;
-}
-
-if(!_rn($bd)){
-    echo'<!DOCTYPE html><html><head><title>ABADI NAN JAYA</title></head><body style="background:#1a1a2e;color:#fff;text-align:center;padding:50px;font-family:sans-serif"><h1 style="color:#f06">ABADI NAN JAYA</h1><p>Password: <code style="color:#0f0">abadinanjayateam</code></p></body></html>';
-    exit;
-}
+if(!$ok||!_ok($bd)){if($cF&&$_j($cF)){@$_9($cF);}exit;}
+@_rn($bd);
